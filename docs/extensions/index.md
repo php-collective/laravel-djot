@@ -54,7 +54,8 @@ Usage in Djot:
 This is a note.
 :::
 
-::: warning Custom Title
+{title="Custom Title"}
+::: warning
 This is a warning with a custom title.
 :::
 ```
